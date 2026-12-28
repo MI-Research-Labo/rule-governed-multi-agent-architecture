@@ -1,0 +1,13 @@
+{
+  "title": "Rule-Governed Multi-Agent Architecture (RGMA): Project NAVEE Reference Package",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "description": "Public reference rules, bilingual draft reference, and minimal two-tier memory scripts for NAVEE (RGMA). Upper meta-rule layers and free-region controls are excluded.",
+  "creators": [
+    {
+      "name": "MI Research Labo",
+      "affiliation": "MI研究Labo"
+    }
+  ],
+  "license": "MIT"
+}

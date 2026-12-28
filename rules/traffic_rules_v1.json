@@ -1,0 +1,28 @@
+{
+  "project": "NAVEE",
+  "architecture": "RGMA",
+  "version": "1.1.0",
+  "canonical_spec": {
+    "path": "docs/canonical_spec_v1.md",
+    "paper_draft_path": "docs/paper_draft_rgma_v1_1.md",
+    "mode": "read_only"
+  },
+  "memory_tiers": {
+    "external_canonical": {
+      "role": "approved_audit_store",
+      "direct_worker_write": false
+    },
+    "internal_working": {
+      "role": "isolated_draft_buffer",
+      "direct_worker_write": true
+    }
+  },
+  "promotion_policy": {
+    "require_audit_approval": true,
+    "require_version_match": true,
+    "forbidden_terms": [
+      "meta_rule_secret",
+      "free_region_bypass"
+    ]
+  }
+}
